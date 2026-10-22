@@ -1,0 +1,425 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Drive Wave makes car rentals easy. Explore our vehicles and plan your next journey.">
+
+    <title>Drive Wave | Car Rental</title>
+
+    <link rel="icon" href="/img/jeep.png" type="image/x-icon">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Boxicons -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <a href="#home" class="logo" aria-label="Drive Wave Home">
+            <img src="img/jeep.png" alt="Drive Wave logo">
+        </a>
+
+        <p class="Drive">Drive Wave</p>
+
+        <div class="bx bx-menu" id="menu-icon"
+            role="button" tabindex="0"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"></div>
+
+        <ul class="navbar">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#ride">Ride</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+        </ul>
+
+        <div class="header-btn">
+            <a href="signup.html" class="sign-up">Sign Up</a>
+            <a href="signin.html" class="sign-in">Sign In</a>
+        </div>
+    </header>
+
+
+    <!-- Home -->
+    <section class="home" id="home">
+
+        <div class="text">
+            <h1><span>Looking</span> to <br>rent a car?</h1>
+
+            <p>
+                Discover a simple and convenient way to rent a car
+                with Drive Wave. Choose your destination, select your
+                dates, and get ready for your next journey.
+            </p>
+
+            <div class="app-stores">
+                <a href="https://www.apple.com/app-store/"
+                    target="_blank" rel="noopener noreferrer"
+                    aria-label="Visit Apple App Store">
+                    <img src="img/ios.png" alt="Download on the App Store">
+                </a>
+
+                <a href="https://play.google.com/store"
+                    target="_blank" rel="noopener noreferrer"
+                    aria-label="Visit Google Play Store">
+                    <img src="img/googleplay.png" alt="Get it on Google Play">
+                </a>
+            </div>
+        </div>
+
+        <!-- Booking Form -->
+        <div class="form-container">
+            <form action="#services" method="get">
+
+                <div class="input-box">
+                    <label for="location">Location</label>
+                    <input
+                        type="text"
+                        id="location"
+                        name="location"
+                        placeholder="Search places"
+                        autocomplete="address-level2"
+                        required>
+                </div>
+
+                <div class="input-box">
+                    <label for="pickup-date">Pickup Date</label>
+                    <input
+                        type="date"
+                        id="pickup-date"
+                        name="pickup_date"
+                        required>
+                </div>
+
+                <div class="input-box">
+                    <label for="return-date">Return Date</label>
+                    <input
+                        type="date"
+                        id="return-date"
+                        name="return_date"
+                        required>
+                </div>
+
+                <button type="submit" class="btn">
+                    Find a Car
+                </button>
+
+            </form>
+        </div>
+
+    </section>
+
+
+    <!-- Ride -->
+    <section class="ride" id="ride">
+
+        <div class="heading">
+            <span>How It Works</span>
+            <h1>Rent with 3 Easy Steps</h1>
+        </div>
+
+        <div class="ride-container">
+
+            <div class="box">
+                <i class="bx bxs-map" aria-hidden="true"></i>
+                <h2>Choose a Location</h2>
+                <p>
+                    Select your preferred pickup location and
+                    explore available rental vehicles.
+                </p>
+            </div>
+
+            <div class="box">
+                <i class="bx bxs-calendar-check" aria-hidden="true"></i>
+                <h2>Choose Your Dates</h2>
+                <p>
+                    Select your pickup and return dates to plan
+                    your journey with ease.
+                </p>
+            </div>
+
+            <div class="box">
+                <i class="bx bxs-calendar-star" aria-hidden="true"></i>
+                <h2>Book a Car</h2>
+                <p>
+                    Choose a vehicle that suits your needs and
+                    get ready to hit the road.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Services / Available Cars -->
+    <section class="services" id="services">
+
+        <div class="heading">
+            <span>Best Services</span>
+            <h1>Explore Our Top Deals <br>From Top-Rated Dealers</h1>
+        </div>
+
+        <div class="service-container">
+
+            <div class="box">
+                <div class="box-img">
+                    <img src="img/car1.jpg" alt="Rental car option 1" loading="lazy">
+                </div>
+                <p>2022</p>
+                <h3>Premium Rental Car</h3>
+                <h2>999 <span>| Day</span></h2>
+                <a href="#home" class="btn">Rent Now</a>
+            </div>
+
+            <div class="box">
+                <div class="box-img">
+                    <img src="img/car2.jpg" alt="Rental car option 2" loading="lazy">
+                </div>
+                <p>2022</p>
+                <h3>Comfort Rental Car</h3>
+                <h2>999 <span>| Day</span></h2>
+                <a href="#home" class="btn">Rent Now</a>
+            </div>
+
+            <div class="box">
+                <div class="box-img">
+                    <img src="img/car3.jpg" alt="Rental car option 3" loading="lazy">
+                </div>
+                <p>2023</p>
+                <h3>Family Rental Car</h3>
+                <h2>999 <span>| Day</span></h2>
+                <a href="#home" class="btn">Rent Now</a>
+            </div>
+
+            <div class="box">
+                <div class="box-img">
+                    <img src="img/car4.jpg" alt="Rental car option 4" loading="lazy">
+                </div>
+                <p>2023</p>
+                <h3>City Rental Car</h3>
+                <h2>999 <span>| Day</span></h2>
+                <a href="#home" class="btn">Rent Now</a>
+            </div>
+
+            <div class="box">
+                <div class="box-img">
+                    <img src="img/car5.jpg" alt="Rental car option 5" loading="lazy">
+                </div>
+                <p>2024</p>
+                <h3>Luxury Rental Car</h3>
+                <h2>999 <span>| Day</span></h2>
+                <a href="#home" class="btn">Rent Now</a>
+            </div>
+
+            <div class="box">
+                <div class="box-img">
+                    <img src="img/car6.jpg" alt="Rental car option 6" loading="lazy">
+                </div>
+                <p>2024</p>
+                <h3>Adventure Rental Car</h3>
+                <h2>999 <span>| Day</span></h2>
+                <a href="#home" class="btn">Rent Now</a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About -->
+    <section class="about" id="about">
+
+        <div class="heading">
+            <span>About Us</span>
+            <h1>Best Customer Experience</h1>
+        </div>
+
+        <div class="about-container">
+
+            <div class="about-img">
+                <img src="img/about.png"
+                    alt="Drive Wave car rental service"
+                    loading="lazy">
+            </div>
+
+            <div class="about-text">
+                <span>About Us</span>
+
+                <p>
+                    At Drive Wave, we aim to make every journey
+                    comfortable and convenient. Discover rental
+                    options that suit your travel plans and enjoy
+                    a simpler way to get on the road.
+                </p>
+
+                <a href="#services" class="btn">Explore Cars</a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Reviews -->
+    <section class="reviews" id="reviews">
+
+        <div class="heading">
+            <span>Reviews</span>
+            <h1>What Our Customers Say</h1>
+        </div>
+
+        <div class="reviews-container">
+
+            <div class="box">
+                <div class="rev-img">
+                    <img src="img/rev1.jpg"
+                        alt="Customer review profile 1"
+                        loading="lazy">
+                </div>
+
+                <h2>Anu</h2>
+
+                <div class="stars" aria-label="4.5 out of 5 stars">
+                    <i class="bx bxs-star" aria-hidden="true"></i>
+                    <i class="bx bxs-star" aria-hidden="true"></i>
+                    <i class="bx bxs-star" aria-hidden="true"></i>
+                    <i class="bx bxs-star" aria-hidden="true"></i>
+                    <i class="bx bxs-star-half" aria-hidden="true"></i>
+                </div>
+
+                <p>
+                    A convenient experience that made planning
+                    my journey much easier.
+                </p>
+            </div>
+
+            <div class="box">
+                <div class="rev-img">
+                    <img src="img/rev2.jpg"
+                        alt="Customer review profile 2"
+                        loading="lazy">
+                </div>
+
+                <h2>Customer</h2>
+
+                <div class="stars" aria-label="4 out of 5 stars">
+                    <i class="bx bxs-star" aria-hidden="true"></i>
+                    <i class="bx bxs-star" aria-hidden="true"></i>
+                    <i class="bx bxs-star" aria-hidden="true"></i>
+                    <i class="bx bxs-star" aria-hidden="true"></i>
+                    <i class="bx bx-star" aria-hidden="true"></i>
+                </div>
+
+                <p>
+                    The website was easy to navigate, and finding
+                    a suitable car was straightforward.
+                </p>
+            </div>
+
+            <div class="box">
+                <div class="rev-img">
+                    <img src="img/rev3.jpg"
+                        alt="Customer review profile 3"
+                        loading="lazy">
+                </div>
+
+                <h2>Customer</h2>
+
+                <div class="stars" aria-label="5 out of 5 stars">
+                    <i class="bx bxs-star" aria-hidden="true"></i>
+                    <i class="bx bxs-star" aria-hidden="true"></i>
+                    <i class="bx bxs-star" aria-hidden="true"></i>
+                    <i class="bx bxs-star" aria-hidden="true"></i>
+                    <i class="bx bxs-star" aria-hidden="true"></i>
+                </div>
+
+                <p>
+                    A simple way to explore car rental options
+                    for my next trip.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Newsletter -->
+    <section class="newsletter" id="newsletter">
+
+        <h2>Subscribe to Our Newsletter</h2>
+
+        <form action="#" method="post" class="box">
+
+            <label for="newsletter-email" class="visually-hidden">
+                Email address
+            </label>
+
+            <input
+                type="email"
+                id="newsletter-email"
+                name="email"
+                placeholder="Enter your email..."
+                autocomplete="email"
+                required>
+
+            <button type="submit" class="btn">
+                Subscribe
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="copyright">
+
+        <p>&copy; 2026 Drive Wave. All rights reserved.</p>
+
+        <div class="social">
+            <a href="https://www.facebook.com/"
+                target="_blank" rel="noopener noreferrer"
+                aria-label="Facebook">
+                <i class="bx bxl-facebook" aria-hidden="true"></i>
+            </a>
+
+            <a href="https://www.twitter.com/"
+                target="_blank" rel="noopener noreferrer"
+                aria-label="Twitter">
+                <i class="bx bxl-twitter" aria-hidden="true"></i>
+            </a>
+
+            <a href="https://www.instagram.com/"
+                target="_blank" rel="noopener noreferrer"
+                aria-label="Instagram">
+                <i class="bx bxl-instagram" aria-hidden="true"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/"
+                target="_blank" rel="noopener noreferrer"
+                aria-label="LinkedIn">
+                <i class="bx bxl-linkedin" aria-hidden="true"></i>
+            </a>
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
