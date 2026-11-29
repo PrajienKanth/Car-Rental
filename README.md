@@ -1,19 +1,35 @@
 # Drive Wave – Car Rental Website
 
-A responsive, front-end-only landing page for a fictional car rental service, **Drive Wave**. Built with plain HTML, CSS and JavaScript – no build step, no dependencies to install.
+A responsive car rental website for a fictional brand, **Drive Wave**, built with HTML and CSS (plus a small amount of vanilla JavaScript for interactivity). It was developed as part of a web development internship at **PC Health Care** (July 2023 – Aug 2023) and deployed on **Netlify**.
+
+🔗 **Live site:** _add your Netlify URL here_
+
+## Overview
+
+The goal of the project was to build a clear, user-friendly interface for browsing and booking rental cars. It focuses on solid HTML structure and CSS styling, and is organized into separate, easy-to-navigate pages.
 
 ## Features
 
-- **Responsive layout** – desktop, tablet and mobile breakpoints (1100px / 850px / 600px / 380px)
-- **Mobile navigation menu** – keyboard accessible; closes on link click, outside click, `Esc` and when resizing to desktop
-- **Booking form** – location, pickup and return dates, with validation:
-  - past dates are blocked
-  - the return date can't be earlier than the pickup date
-- **Page sections** – hero, "How it works" (3 steps), car listings, about, customer reviews, newsletter, footer
-- **Newsletter form** – validates the email address (demo only, nothing is sent)
-- **Sign Up / Sign In pages** – placeholder forms (demo only, no backend)
-- **Accessibility** – semantic HTML, ARIA labels, focus styles, alt text, reduced-motion support
-- Footer copyright year updates automatically
+- **Landing page** with hero section and booking form (location, pickup date, return date)
+- **How it works** – rent a car in 3 easy steps
+- **Car listings** – a grid of rental cars with year, name, price and a "Rent Now" button
+- **About** and **customer reviews** sections
+- **Newsletter** sign-up form
+- **Sign Up / Sign In pages** (placeholder forms, no backend)
+- **Responsive design** – layouts for desktop, tablet and mobile
+- **Mobile navigation menu** with keyboard support
+- **Form validation** – past dates are blocked and the return date can't be before the pickup date
+- **Accessibility basics** – semantic HTML, ARIA labels, alt text, focus styles
+
+## Tech Stack
+
+| Area        | Technology                                          |
+| ----------- | --------------------------------------------------- |
+| Structure   | HTML5                                               |
+| Styling     | CSS3 (custom properties, flexbox, grid, media queries) |
+| Behaviour   | Vanilla JavaScript (menu, date validation, forms)   |
+| Icons/Fonts | Boxicons and Google Fonts (via CDN)                 |
+| Hosting     | Netlify                                             |
 
 ## Project Structure
 
@@ -31,42 +47,36 @@ Car-Rental/
 
 ## Getting Started
 
-No installation needed. Either:
+No installation or build step is required.
 
-1. Open `index.html` directly in your browser, **or**
-2. Serve it locally:
-
+1. Clone or download this repository:
+   ```bash
+   git clone https://github.com/<your-username>/Car-Rental.git
+   cd Car-Rental
+   ```
+2. Open `index.html` in your browser, **or** serve it locally:
    ```bash
    python3 -m http.server 8000
    # then visit http://localhost:8000
    ```
 
-An internet connection is needed for the icons ([Boxicons](https://boxicons.com/) CDN) and the Poppins font (Google Fonts). Without it the page still works, but icons (including the mobile menu button) won't display.
+An internet connection is needed for the icons (Boxicons) and the Poppins font. Without it the page still works, but icons, including the mobile menu button, won't display.
 
-## Tech Stack
+## Deployment
 
-- HTML5
-- CSS3 (custom properties, flexbox/grid, media queries)
-- Vanilla JavaScript (ES6)
-- Boxicons and Google Fonts via CDN
+The site is static, so it can be hosted anywhere. It is deployed on Netlify:
 
-## Testing
+1. Push the project to GitHub.
+2. In Netlify, choose **Add new site → Import an existing project** and select the repository.
+3. Leave the build command empty and set the publish directory to the project root (`/`).
+4. Deploy.
 
-The site was checked in headless Chrome (Playwright) at 400px, 768px and 1280px widths. Checks covered:
+## Known Limitations / Next Steps
 
-- no JavaScript errors and no missing local files (images, CSS, JS, hero background)
-- date validation and booking form submission
-- newsletter validation
-- mobile menu open/close behaviour
-- no horizontal overflow at any tested width
-- all navigation links resolve
-
-## Known Limitations / Ideas for Next Steps
-
-- The booking form only adds the search terms to the URL; it does not filter or search cars.
+- The booking form only adds the search terms to the URL; it does not filter cars.
 - "Rent Now" buttons link back to the top of the page; there is no checkout flow.
-- All cars currently show the same placeholder price (`999 | Day`) with no currency symbol.
-- Sign Up, Sign In and Newsletter are not connected to a backend.
+- All cars show the same placeholder price (`999 | Day`) with no currency symbol.
+- Sign Up, Sign In and Newsletter are demo forms and aren't connected to a backend.
 - Social and app store links point to the generic home pages of those sites.
 
 ## License
