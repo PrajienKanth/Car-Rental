@@ -2,7 +2,7 @@
 
 A responsive car rental website for a fictional brand, **Drive Wave**, built with HTML and CSS (plus a small amount of vanilla JavaScript for interactivity). It was developed as part of a web development internship at **PC Health Care** (July 2023 – Aug 2023) and deployed on **Netlify**.
 
-🔗 **Live site:** _add your Netlify URL here_
+🔗 **Live site:** (https://drive-wave.netlify.app)
 
 ## Overview
 
@@ -51,7 +51,7 @@ No installation or build step is required.
 
 1. Clone or download this repository:
    ```bash
-   git clone https://github.com/<your-username>/Car-Rental.git
+   git clone https://github.com/PrajienKanth/Car-Rental.git
    cd Car-Rental
    ```
 2. Open `index.html` in your browser, **or** serve it locally:
